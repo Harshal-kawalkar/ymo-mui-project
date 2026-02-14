@@ -57,7 +57,7 @@ function Dashboard() {
             textAlign: "center",
           }}
         >
-          Welcome to Your Mechanic Online 🚗
+          Welcome to Your Mechanic  - Online 🚗
         </Typography> */}
       </Box>
     </Box>
